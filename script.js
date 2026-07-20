@@ -17,7 +17,7 @@
     body.classList.add('page-entered');
   }, 1800);
 
-  const targets = document.querySelectorAll('.section-heading,.service-card,.editorial-image,.editorial-copy,.client-heading,.process-card,.management-grid article,.visual-duo article,.about-visual,.about-main,.tool-grid>div,.industries,.testimonial-heading,.testimonial-card,.portfolio-cta,.faq-intro,.faq-list,.contact');
+  const targets = document.querySelectorAll('.proof,.section-heading,.service-card,.editorial-image,.editorial-copy,.client-heading,.process-card,.pricing-heading,.pricing-card,.pricing-note,.visual-duo article,.about-visual,.about-main,.tool-grid>div,.industries,.testimonial-heading,.testimonial-card,.portfolio-cta,.faq-intro,.faq-list,.contact');
   targets.forEach((target, index) => {
     target.classList.add('reveal-item');
     target.style.setProperty('--reveal-delay', Math.min(index % 4, 3) * 70 + 'ms');
